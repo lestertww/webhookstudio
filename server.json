@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.webhook-studio/webhooks",
+  "title": "Webhook Studio",
+  "description": "Keyless webhook endpoints: capture, wait, replay, forward, and generate types from real traffic.",
+  "version": "0.1.0",
+  "websiteUrl": "https://webhook-studio.com/mcp/setup",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://webhook-studio.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <token>. A keyless read+replay token from POST /api/start (ws_anon_...), or a full-access API key from your dashboard (ws_live_...). See https://webhook-studio.com/mcp/setup",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
