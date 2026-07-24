@@ -32,12 +32,29 @@ claude mcp add --transport http webhook-studio https://webhook-studio.com/mcp \
 
 That `curl` mints a **keyless** read + replay token (no signup) bound to a fresh 3-day endpoint. For
 full access — create endpoints, configure verification, stand up forwards — use a `ws_live_…` key
-from your dashboard. Cursor, VS Code, and other clients: https://webhook-studio.com/mcp/setup
+from your dashboard.
+
+Or add it to your client's MCP config (`~/.cursor/mcp.json`, `.vscode/mcp.json`,
+`claude_desktop_config.json`) — full setup for every client at https://webhook-studio.com/mcp/setup:
+
+```json
+{
+  "mcpServers": {
+    "webhook-studio": {
+      "url": "https://webhook-studio.com/mcp",
+      "headers": { "Authorization": "Bearer ws_live_your_key_here" }
+    }
+  }
+}
+```
+
+The `Authorization` header is optional — omit it for a public connection (the read/replay tools that
+accept a `ws_anon_…` token), or set a `ws_live_…` key for the full toolset.
 
 Listed in the official MCP Registry as [`com.webhook-studio/webhooks`](https://registry.modelcontextprotocol.io/v0/servers?search=webhook-studio).
 The manifest is [`server.json`](./server.json) in this repo.
 
-### The tools
+## Tools
 
 Task-shaped, not resource-shaped — reach for them by intent:
 
