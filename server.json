@@ -5,6 +5,11 @@
   "description": "Keyless webhook endpoints: capture, wait, replay, forward, and generate types from real traffic.",
   "version": "0.1.0",
   "websiteUrl": "https://webhook-studio.com/mcp/setup",
+  "repository": {
+    "url": "https://github.com/lestertww/webhookstudio",
+    "source": "github",
+    "id": "1311164299"
+  },
   "remotes": [
     {
       "type": "streamable-http",
