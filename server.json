@@ -3,8 +3,8 @@
   "name": "com.webhook-studio/webhooks",
   "title": "Webhook Studio",
   "description": "Keyless webhook endpoints: capture, wait, replay, forward, and generate types from real traffic.",
-  "version": "0.1.0",
-  "websiteUrl": "https://webhook-studio.com/mcp/setup",
+  "version": "0.3.3",
+  "websiteUrl": "https://webhook-studio.com/docs/mcp?ref=registry",
   "repository": {
     "url": "https://github.com/lestertww/webhookstudio",
     "source": "github",
@@ -17,7 +17,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <token>. A keyless read+replay token from POST /api/start (ws_anon_...), or a full-access API key from your dashboard (ws_live_...). See https://webhook-studio.com/mcp/setup",
+          "description": "Optional. Leave it out to start keyless: create_bucket then provisions a 3-day endpoint and returns a token for the read and replay tools. Send Bearer ws_live_... (a free API key from your dashboard) for permanent endpoints, forwarding, verification and schemas. See https://webhook-studio.com/docs/mcp",
           "isRequired": false,
           "isSecret": true
         }
