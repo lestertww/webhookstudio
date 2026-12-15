@@ -23,7 +23,7 @@ you actually received.
   really missing from some of your traffic. You can also see which fields changed between two
   versions. Keyless endpoints and sample events don't teach shapes.
 
-How it compares with other tools: https://webhook-studio.com/compare
+How it compares with other tools: https://webhook-studio.com/pricing#compare
 
 ## Use it from your AI tools (MCP)
 
